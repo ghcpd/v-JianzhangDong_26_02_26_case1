@@ -1,0 +1,10 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-8.3.3, pluggy-1.6.0
+rootdir: D:\projects\v-JianzhangDong_26_02_26_case1\oswe-vscode-secondary\v-JianzhangDong_26_02_26_case1\issue_fixed
+plugins: anyio-4.12.1, cov-4.1.0
+collected 3 items
+
+tests\test_main.py .                                                     [ 33%]
+tests\test_utils.py ..                                                   [100%]
+
+============================== 3 passed in 3.39s ==============================
