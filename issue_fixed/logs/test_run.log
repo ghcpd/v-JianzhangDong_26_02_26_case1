@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-7.4.3, pluggy-1.6.0 -- D:\python\python.exe
+cachedir: .pytest_cache
+rootdir: D:\projects\v-JianzhangDong_26_02_26_case1\Claude-haiku-4.5\v-JianzhangDong_26_02_26_case1\issue_fixed
+plugins: anyio-4.12.1, cov-4.1.0
+collecting ... collected 3 items
+
+tests/test_main.py::test_data_endpoint PASSED                            [ 33%]
+tests/test_utils.py::test_generate_dataframe PASSED                      [ 66%]
+tests/test_utils.py::test_compute_average_score PASSED                   [100%]
+
+============================== warnings summary ===============================
+..\..\..\..\..\python\Lib\site-packages\dateutil\tz\tz.py:37
+  D:\python\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 3 passed, 1 warning in 1.19s =========================
