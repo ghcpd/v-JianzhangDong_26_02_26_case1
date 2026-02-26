@@ -1,0 +1,62 @@
+[
+  {
+    "package": "Flask",
+    "old_version": "2.0.0",
+    "new_version": "2.3.3",
+    "reason": "Upgrade to latest stable release with security fixes and Python 3.14 compatibility"
+  },
+  {
+    "package": "pandas",
+    "old_version": "1.5.0",
+    "new_version": "3.0.1",
+    "reason": "Major version bump for up-to-date features and security improvements"
+  },
+  {
+    "package": "numpy",
+    "old_version": "1.23.0",
+    "new_version": "2.3.5",
+    "reason": "Bring numerical library to latest stable, fixes vulnerabilities"
+  },
+  {
+    "package": "requests",
+    "old_version": "2.25.0",
+    "new_version": "2.31.0",
+    "reason": "Security updates and improved HTTP support"
+  },
+  {
+    "package": "scikit-learn",
+    "old_version": "1.0.0",
+    "new_version": "1.8.0",
+    "reason": "Updated ML library to latest compatible release"
+  },
+  {
+    "package": "matplotlib",
+    "old_version": "3.5.0",
+    "new_version": "3.10.8",
+    "reason": "Latest plotting library version with bug fixes"
+  },
+  {
+    "package": "pytest",
+    "old_version": "6.2.5",
+    "new_version": "8.3.3",
+    "reason": "Testing framework updated for new features and security"
+  },
+  {
+    "package": "python-dateutil",
+    "old_version": "2.8.1",
+    "new_version": "2.9.0.post0",
+    "reason": "Dependency update for date parsing improvements"
+  },
+  {
+    "package": "pyyaml",
+    "old_version": "5.4.1",
+    "new_version": "6.0.1",
+    "reason": "YAML parser updated to address CVEs"
+  },
+  {
+    "package": "click",
+    "old_version": "7.1.2",
+    "new_version": "8.1.7",
+    "reason": "CLI library upgraded for security and Python 3.14 support"
+  }
+]
