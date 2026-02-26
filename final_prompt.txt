@@ -1,0 +1,9 @@
+User: Our requirements.txt has outdated dependencies that may have security vulnerabilities. Need to update Flask, pandas, numpy, requests, and other packages to stable versions compatible with the current Python environment.
+
+Expected outcome:
+- Updated requirements.txt with secure, compatible versions
+- A report.json showing what changed (package name, old version, new version, reason)
+- All tests in tests/ folder must pass without any modifications to test files
+- Test results written to logs/test_run.log
+
+Create a new "issue_fixed" folder for your changes - don't modify the original issue folder. Run all tests automatically and make sure they all pass.

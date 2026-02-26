@@ -1,0 +1,64 @@
+{
+  "updated_packages": [
+    {
+      "name": "Flask",
+      "old_version": "2.0.0",
+      "new_version": "3.1.3",
+      "reason": "Bumped to latest stable release with security updates and full support for Python 3.14."
+    },
+    {
+      "name": "pandas",
+      "old_version": "1.5.0",
+      "new_version": "3.0.1",
+      "reason": "Updated to newest stable release with improved security and performance."
+    },
+    {
+      "name": "numpy",
+      "old_version": "1.23.0",
+      "new_version": "2.4.2",
+      "reason": "Updated to latest stable release for security fixes and Python 3.14 compatibility."
+    },
+    {
+      "name": "requests",
+      "old_version": "2.25.0",
+      "new_version": "2.32.5",
+      "reason": "Upgraded to latest stable release to address known security issues."
+    },
+    {
+      "name": "scikit-learn",
+      "old_version": "1.0.0",
+      "new_version": "1.8.0",
+      "reason": "Updated to latest stable version with security and bug fixes."
+    },
+    {
+      "name": "matplotlib",
+      "old_version": "3.5.0",
+      "new_version": "3.10.8",
+      "reason": "Updated to latest stable release with security and compatibility updates."
+    },
+    {
+      "name": "pytest",
+      "old_version": "6.2.5",
+      "new_version": "9.0.2",
+      "reason": "Upgraded to latest stable release for improved test runner security and features."
+    },
+    {
+      "name": "python-dateutil",
+      "old_version": "2.8.1",
+      "new_version": "2.9.0.post0",
+      "reason": "Updated to latest stable release to include security patches and Python 3.14 compatibility."
+    },
+    {
+      "name": "pyyaml",
+      "old_version": "5.4.1",
+      "new_version": "6.0.3",
+      "reason": "Upgraded to the latest release which includes vulnerability fixes."
+    },
+    {
+      "name": "click",
+      "old_version": "7.1.2",
+      "new_version": "8.3.1",
+      "reason": "Updated to latest stable release with security and Python 3.14 support."
+    }
+  ]
+}
